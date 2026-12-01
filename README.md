@@ -6,13 +6,13 @@ Me chamo [Arthur](https://br.linkedin.com/in/arthur-neres-qa), tenho 27 anos e s
 
 
 <p align="left">
-    <a href="https://www.youtube.com/@larissakich">
+    <a href="">
         <img 
             São Paulo-USA-Green?style=for-the-badge&logo=location&logoColor=white
             src="https://custom-icon-badges.demolab.com/badge/São Paulo-BR-green?style=for-the-badge&logo=location&logoColor=white"
         />
     </a> 
-    <a href="https://github.com/Larissakich?tab=followers">
+    <a href="mailto:arthurdev.neres@outlook.com">
         <img 
             alt="Link" 
             title="Me siga no GitHub" 
